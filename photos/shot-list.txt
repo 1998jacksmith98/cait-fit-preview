@@ -1,0 +1,36 @@
+photos/shot-list.txt — CaitFit / Caitlin Rowe (@caitfitt_)
+Built 29 Dec 2026 (Europe/London).
+Images: full-size images from Instagram's CDN. All of her original photo slides are square; these are full originals, not square crops.
+
+Kept: 28 solo photos (20 in photos/, 8 in photos/extras/). She is the only person in each frame. No text overlay on kept files.
+
+photos/hero-01.jpg — DJmG-y_obUP slide 2 — 1440x1440 — Chosen hero. Bedroom mirror selfie in a cream workout set, face clearly visible and a slight smile; phone held beside her face, light plain background. The area to her right is relatively plain for website text.
+photos/owner-01-brown-workout-portrait-DJUE2BUI4J3.jpg — DJUE2BUI4J3 slide 2 — 1440x1440 — Full-length bedroom mirror selfie in a brown workout set, face visible, looking slightly down. For the story section.
+photos/owner-02-brown-jacket-portrait-Ddi79gfCCrP.jpg — Ddi79gfCCrP slide 1 — 4096x4096 — Close mirror portrait in a brown jacket and black top, face visible against a plain light wall.
+photos/owner-03-grey-sweatshirt-stairs-Db07OERiCvA.jpg — Db07OERiCvA slide 1 — 4096x4096 — Mirror selfie beside stairs in an off-shoulder grey sweatshirt, face visible.
+photos/owner-04-pt-certificate-DaIrEo1CNFK.jpg — DaIrEo1CNFK slide 3 — 3024x3023 — Standing outside a front door holding her PT certificate, grey sweatshirt and black leggings.
+photos/owner-05-striped-top-mirror-DfQAodpiB1I.jpg — DfQAodpiB1I slide 14 — 4096x4096 — Mirror selfie in a striped top and brown jacket, face visible.
+photos/owner-06-round-mirror-brown-coat-DdzLAECiLCU.jpg — DdzLAECiLCU slide 1 — 4096x4096 — Round-mirror selfie in a brown belted coat in front of dark doors, face visible.
+photos/owner-07-black-top-jeans-mirror-Db07OERiCvA.jpg — Db07OERiCvA slide 8 — 4096x4095 — Mirror selfie in a black sleeveless top and jeans, carrying a white bag, face visible.
+photos/owner-08-blue-dress-mirror-Dg8IOFOCAle.jpg — Dg8IOFOCAle slide 1 — 3784x3784 — Full-length mirror selfie in a navy dress, holding the phone beside her face.
+photos/action-01-woodland-walk-dog-DUOeNZzDJNS.jpg — DUOeNZzDJNS slide 9 — 1200x1200 — Outdoor walk on a woodland path beside a stream, smiling, with her dog. Only Caitlin and the dog are visible.
+photos/action-02-lakeside-hike-dogs-DUgcdV4DCGp.jpg — DUgcdV4DCGp slide 1 — 1440x1440 — Seen from behind on a lakeside hike with two dogs; open sky at the top leaves room for text.
+photos/action-03-walking-through-gym-DbArzcaIZg7.jpg — DbArzcaIZg7 slide 1 — 3631x3631 — Standing inside a gym squat rack in a black sports top and grey trousers; small physical gym sign at the top.
+photos/training-01-lat-pulldown-studio-DKZlpcOtSCn.jpg — DKZlpcOtSCn slide 1 — 1152x1152 — Rear view doing a lat pulldown on a dark photography-studio set.
+photos/training-02-dumbbells-gym-floor-pov-DeFI1ApiJdM.jpg — DeFI1ApiJdM slide 4 — 4096x4096 — POV looking down at her trainers and two dumbbells on the gym floor.
+photos/training-03-black-playsuit-gym-DbnSlkAiIuH.jpg — DbnSlkAiIuH slide 1 — 4096x4096 — Gym mirror selfie in a black playsuit, phone covering her face; gym equipment and a wall screen behind.
+photos/training-04-black-playsuit-studio-DacjrFbCC0u.jpg — DacjrFbCC0u slide 1 — 4096x4096 — Full-length mirror selfie in a black playsuit in a turquoise and grey training studio.
+photos/training-05-seated-gym-bench-DTqgIIFjLSq.jpg — DTqgIIFjLSq slide 1 — 1440x1440 — Seated on a gym bench in a navy tracksuit with dumbbells in front; phone covering her face.
+photos/training-06-squat-rack-dark-outfit-DTGSL6cDJfq.jpg — DTGSL6cDJfq slide 1 — 1440x1440 — Gym mirror selfie framed by a squat rack, dark sports bra and loose trousers; phone covering her face.
+photos/training-07-blue-outfit-locker-room-DdTePuCiGsM.jpg — DdTePuCiGsM slide 2 — 3571x3571 — Side-view changing-room mirror selfie in a blue workout set, phone covering her face.
+photos/training-08-blue-leggings-changing-room-DfQAodpiB1I.jpg — DfQAodpiB1I slide 4 — 3837x3837 — Changing-room mirror selfie in a grey hooded top and blue leggings, phone beside her face; physical gym branding on the lockers.
+photos/extras/extra-christmas-tree-black-dress-DEPqffoob9j.jpg — DEPqffoob9j slide 1 — 1440x1440 — Smiling beside a Christmas tree in a black dress; seasonal lighting.
+photos/extras/extra-grey-sweatshirt-mirror-DTGSL6cDJfq.jpg — DTGSL6cDJfq slide 3 — 1440x1440 — Mirror selfie in a grey sweatshirt; lower light and similar setting to the stairs selfie in the main set.
+photos/extras/extra-berry-workout-bedroom-DVwYm10DKTM.jpg — DVwYm10DKTM slide 1 — 1440x1440 — Bedroom mirror selfie in a berry-red workout set; face covered by her phone.
+photos/extras/extra-rear-squat-dark-gym-Db5aaAbiJXi.jpg — Db5aaAbiJXi slide 1 — 1179x1179 — Rear view in a squat position in a dark red-lit gym; very dark and lower resolution.
+photos/extras/extra-white-top-mirror-Da-0zUKiA_0.jpg — Da-0zUKiA_0 slide 7 — 4096x4095 — Mirror selfie in a white top, phone covering her face.
+photos/extras/extra-dog-walk-pov-Dbi3VeDiGHJ.jpg — Dbi3VeDiGHJ slide 11 — 4096x4095 — POV of her hand petting her dog outdoors; useful as a detail shot, but most of her is out of frame.
+photos/extras/extra-black-outfit-locker-room-DTGSL6cDJfq.jpg — DTGSL6cDJfq slide 5 — 1440x1439 — Changing-room mirror selfie in a black sports bra and black trousers, phone covering her face.
+photos/extras/extra-grey-top-black-shorts-DeFI1ApiJdM.jpg — DeFI1ApiJdM slide 1 — 4096x4096 — Changing-room mirror selfie in a grey top and black shorts; phone covers her face, and the setting repeats another main photo.
+
+Skipped photos are listed in BRIEF.md.
