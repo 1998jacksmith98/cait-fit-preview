@@ -1,0 +1,406 @@
+{
+  "tradingName": "CaitFit",
+  "wordmark": {
+    "first": "Cait",
+    "middle": null,
+    "last": "Fit"
+  },
+  "firstName": "Caitlin",
+  "fullName": "Caitlin Rowe",
+  "instagram": {
+    "handle": "caitfitt_",
+    "url": "https://www.instagram.com/caitfitt_/"
+  },
+  "location": {
+    "area": "Greater Manchester",
+    "region": null
+  },
+  "faviconInitials": "CF",
+  "colours": {
+    "accent": "#8F7152",
+    "accentLight": "#CEAA76",
+    "dark": "#1D1710",
+    "offWhite": "#E8DDBD"
+  },
+  "meta": {
+    "title": "CaitFit | Women’s Personal Training in Greater Manchester & Online Coaching",
+    "description": "Caitlin Rowe is a Level 3 Personal Trainer helping women build strength, confidence and habits that last. In-person PT in Greater Manchester, online coaching and hybrid training.",
+    "url": "https://cait-fit-preview.vercel.app",
+    "ogTitle": null,
+    "ogDescription": null,
+    "twitterTitle": null,
+    "twitterDescription": null
+  },
+  "navigation": {
+    "desktop": [
+      {
+        "label": "Story",
+        "href": "#story"
+      },
+      {
+        "label": "Training",
+        "href": "#services"
+      },
+      {
+        "label": "Online",
+        "href": "#online"
+      },
+      {
+        "label": "Reviews",
+        "href": "#reviews"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "label": "Enquire",
+        "href": "#enquire"
+      }
+    ],
+    "mobile": [
+      {
+        "label": "My story",
+        "href": "#story"
+      },
+      {
+        "label": "Train with me",
+        "href": "#train"
+      },
+      {
+        "label": "Ways to train",
+        "href": "#services"
+      },
+      {
+        "label": "Online coaching",
+        "href": "#online"
+      },
+      {
+        "label": "Client stories",
+        "href": "#reviews"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "label": "Enquire",
+        "href": "#enquire"
+      }
+    ]
+  },
+  "mobileCta": [
+    {
+      "label": "Enquire now",
+      "href": "#enquire"
+    },
+    {
+      "label": "Online coaching",
+      "href": "#online"
+    }
+  ],
+  "hero": {
+    "eyebrow": "[[locationDisplay]]",
+    "headline": {
+      "text": "Feel strong.",
+      "accent": "Feel like yourself."
+    },
+    "subline": "I’m Caitlin, a Level 3 Personal Trainer. Let’s build your strength and confidence together.",
+    "primaryCta": "Start with a chat",
+    "secondaryCta": "See online coaching"
+  },
+  "story": {
+    "eyebrow": "My story",
+    "headline": {
+      "text": "Hello,",
+      "accent": "I’m Caitlin."
+    },
+    "paragraphs": [
+      "Sport has always been a huge part of my life, from netball and gymnastics to lifting, running and long walks with my dogs. When I started sharing my fitness journey, it took me a while to find the courage. Training has changed much more than how I look: it’s changed my mindset and helped me understand how to fuel my body and balance life.",
+      "In 2024 I hired a coach to learn more about training, technique and nutrition. Working with a coach inspired me to help other women find their way in the fitness world. In 2026 I qualified as a Level 3 Personal Trainer with Origym, after two years of studying alongside work and a busy personal life.",
+      "You don’t need to have it all figured out before you start. With the right plan, the right guidance and someone in your corner, we’ll build habits that fit your life."
+    ],
+    "credentials": [
+      "Level 3 Personal Trainer",
+      "Qualified with Origym, 2026"
+    ],
+    "specialisms": [
+      "Women’s strength training",
+      "Lower body & glutes",
+      "Balanced nutrition",
+      "Confidence & sustainable habits"
+    ]
+  },
+  "train": {
+    "eyebrow": "How I coach",
+    "headline": {
+      "text": "Clear plans.",
+      "accent": "Real support."
+    },
+    "intro": "You’ll always know what you’re doing and why. We’ll work with the time you have, the place you’re starting from and the life you actually live.",
+    "points": [
+      {
+        "title": "A plan made for you",
+        "text": "Strength training tailored to your goals, your experience and your week."
+      },
+      {
+        "title": "Food without the fads",
+        "text": "Practical nutrition guidance that leaves room for a balanced life."
+      },
+      {
+        "title": "Support along the way",
+        "text": "Encouragement, accountability and a record of your progress to keep you going."
+      }
+    ],
+    "video": {
+      "file": "auto",
+      "alt": "Caitlin doing a leg-day training session",
+      "posterTime": 0
+    }
+  },
+  "services": {
+    "eyebrow": "Ways to train",
+    "headline": {
+      "text": "Three ways",
+      "accent": "to train with me."
+    },
+    "intro": "Choose the support that suits your routine. Each option comes with a personalised plan and a coach who wants you to feel confident.",
+    "items": {
+      "inPerson": {
+        "introTitle": "In person",
+        "introText": "Face-to-face personal training in Greater Manchester.",
+        "title": "In-person PT",
+        "text": "One-to-one sessions in Greater Manchester. I’ll guide you through your exercises, check your technique and help you feel at home in the gym.",
+        "tag": null,
+        "featured": false,
+        "cta": "Ask about in-person PT",
+        "ctaHref": "#enquire",
+        "formOption": "In-person PT (Greater Manchester)"
+      },
+      "online": {
+        "introTitle": "Online",
+        "introText": "Personal 1:1 coaching wherever you train.",
+        "title": "Online coaching",
+        "text": "A tailored training plan, nutrition guidance and ongoing support, so you can work towards your goals around your own schedule.",
+        "tag": "1:1 coaching",
+        "featured": true,
+        "cta": "How online coaching works",
+        "ctaHref": "#online",
+        "formOption": "Online coaching"
+      },
+      "hybrid": {
+        "introTitle": "Hybrid",
+        "introText": "In-person sessions combined with online coaching.",
+        "title": "Hybrid coaching",
+        "text": "Meet me in person to work on your technique and confidence, then carry on with an online plan and my support between sessions.",
+        "tag": null,
+        "featured": false,
+        "cta": "Ask about hybrid",
+        "ctaHref": "#enquire",
+        "formOption": "Hybrid coaching"
+      }
+    }
+  },
+  "online": {
+    "eyebrow": "Online coaching",
+    "headline": {
+      "text": "Coached online,",
+      "accent": "at your pace."
+    },
+    "intro": "Having a coach made a real difference to my own training. With CaitFit online coaching, you’ll get a plan built around your goals, plus support and accountability wherever you are.",
+    "benefitsTitle": "What’s included",
+    "benefits": [
+      {
+        "title": "Tailored training plan",
+        "text": "exercises chosen for your goals, your experience and the time you have."
+      },
+      {
+        "title": "Nutrition guidance",
+        "text": "simple, balanced eating advice, with no fad diets."
+      },
+      {
+        "title": "Support & accountability",
+        "text": "a coach you can turn to when you have questions or need encouragement."
+      },
+      {
+        "title": "Progress tracking",
+        "text": "a way to see how far you’ve come, beyond the number on the scales."
+      }
+    ],
+    "stepsTitle": "Getting started",
+    "steps": [
+      {
+        "title": "Get in touch",
+        "text": "Send an enquiry or DM me COACHING on Instagram. Please allow 24 hours for a reply."
+      },
+      {
+        "title": "Tell me about you",
+        "text": "We’ll talk about what you’d like to achieve, where you train and what your week looks like."
+      },
+      {
+        "title": "Start your plan",
+        "text": "Begin training with your personalised programme and nutrition guidance."
+      },
+      {
+        "title": "Track your progress",
+        "text": "We’ll keep an eye on what’s working and adjust your training as you grow in confidence."
+      }
+    ],
+    "audienceTitle": "Who it’s for",
+    "audience": [
+      {
+        "title": "New to the gym",
+        "text": "You’d like to walk in knowing what to do and feeling comfortable asking questions."
+      },
+      {
+        "title": "Busy women",
+        "text": "You want a routine that fits around work, family and everything else."
+      },
+      {
+        "title": "Ready for something sustainable",
+        "text": "You’re tired of starting over and want habits you can stick with."
+      }
+    ],
+    "cta": "Enquire about online coaching"
+  },
+  "gallery": {
+    "eyebrow": "A little of my world",
+    "headline": {
+      "text": "A glimpse of",
+      "accent": "my days."
+    },
+    "hint": "Swipe →"
+  },
+  "results": {
+    "eyebrow": "Behind the scenes",
+    "headline": {
+      "text": "Little steps.",
+      "accent": "Lasting habits."
+    },
+    "intro": "From strength sessions to everyday movement, this is a glimpse of how I train. You don’t need to change everything at once.",
+    "note": "Starting from scratch, returning to exercise or building on what you already do? We can start from where you are now."
+  },
+  "kit": null,
+  "faq": {
+    "eyebrow": "FAQ",
+    "headline": {
+      "text": "Questions?",
+      "accent": "Let’s talk."
+    },
+    "items": [
+      {
+        "question": "I’m a beginner. Can I still train with you?",
+        "answer": "Of course. We’ll start with exercises that suit you, and I’ll explain how to do them. There are no silly questions, and you never have to feel that you should already know your way around a gym."
+      },
+      {
+        "question": "Where do in-person sessions take place?",
+        "answer": "In-person personal training is available in Greater Manchester. Get in touch and we can discuss a suitable place and time."
+      },
+      {
+        "question": "Where can I do online coaching?",
+        "answer": "Wherever suits you. Tell me whether you train at the gym or at home and what equipment you have, and I’ll tailor your plan to it."
+      },
+      {
+        "question": "What’s the difference between online and hybrid coaching?",
+        "answer": "Online coaching is fully remote. Hybrid coaching combines online support with face-to-face sessions in Greater Manchester, so I can work with you on your technique in person."
+      },
+      {
+        "question": "Will I have to follow a strict diet?",
+        "answer": "I don’t believe in fad diets. I’ll give you balanced nutrition guidance that works with your everyday life."
+      },
+      {
+        "question": "How do I get started?",
+        "answer": "Send an enquiry below or DM me COACHING or READY on Instagram at [[instagram]]. Tell me whether you’d prefer in-person, online or hybrid coaching. Please allow 24 hours for me to reply."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Enquire",
+    "headline": {
+      "text": "Ready to start?",
+      "accent": "Let’s talk."
+    },
+    "intro": "Tell me a little about your goals and how you’d like to train. If you’re not sure which option suits you, we can work that out together. Please allow 24 hours for my response.",
+    "instagramLink": "DM me on Instagram",
+    "instagramButton": "DM on Instagram",
+    "submit": "Send enquiry",
+    "note": "Preview form — messages aren’t sent from this page yet.",
+    "messagePlaceholder": "Your goals, your experience and the kind of training you’re interested in…",
+    "successTitle": "Got it — thank you.",
+    "successText": "This is a preview site, so your message hasn’t been sent. To reach me directly, send me a DM on Instagram."
+  },
+  "images": {
+    "auto": true,
+    "hero": {
+      "file": "hero-01.jpg",
+      "alt": "Caitlin Rowe, personal trainer, in a cream workout set"
+    },
+    "storyPortrait": {
+      "file": "owner-02-brown-jacket-portrait-Ddi79gfCCrP.jpg",
+      "alt": "Portrait of Caitlin in a brown jacket",
+      "position": "center 25%"
+    },
+    "services": {
+      "online": {
+        "file": "owner-01-brown-workout-portrait-DJUE2BUI4J3.jpg",
+        "alt": "Caitlin in a brown workout set",
+        "position": "center 25%"
+      }
+    },
+    "gallery": [
+      "action-03-walking-through-gym-DbArzcaIZg7.jpg",
+      "training-02-dumbbells-gym-floor-pov-DeFI1ApiJdM.jpg",
+      "owner-05-striped-top-mirror-DfQAodpiB1I.jpg",
+      "training-03-black-playsuit-gym-DbnSlkAiIuH.jpg",
+      "owner-06-round-mirror-brown-coat-DdzLAECiLCU.jpg",
+      "training-04-black-playsuit-studio-DacjrFbCC0u.jpg",
+      "owner-07-black-top-jeans-mirror-Db07OERiCvA.jpg",
+      "training-05-seated-gym-bench-DTqgIIFjLSq.jpg"
+    ],
+    "videoPoster": {
+      "file": "training-01-lat-pulldown-studio-DKZlpcOtSCn.jpg",
+      "alt": "Caitlin doing a lat pulldown"
+    },
+    "results": [
+      {
+        "file": "training-06-squat-rack-dark-outfit-DTGSL6cDJfq.jpg",
+        "label": "training"
+      },
+      {
+        "file": "owner-08-blue-dress-mirror-Dg8IOFOCAle.jpg",
+        "label": "consistency"
+      },
+      {
+        "file": "training-07-blue-outfit-locker-room-DdTePuCiGsM.jpg",
+        "label": "training"
+      },
+      {
+        "file": "extras/extra-christmas-tree-black-dress-DEPqffoob9j.jpg",
+        "alt": "Caitlin smiling beside a Christmas tree",
+        "label": "consistency",
+        "position": "center 25%"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client stories",
+    "headline": {
+      "text": "In their",
+      "accent": "own words."
+    },
+    "items": [
+      {
+        "quote": "Caitlin made me feel at ease from our very first conversation about what I wanted to achieve. She really takes the time to listen to you, understand your goals and make sure the plan is tailored to you as an individual. She is always so encouraging and supportive, which has made such a difference to my confidence. She explains your exercise plan clearly and takes the time to show you how to carry out each exercise correctly, making sure you understand your form and technique rather than just telling you what to do.",
+        "name": "CaitFit client",
+        "detail": null,
+        "anonymous": true
+      },
+      {
+        "quote": "Then Caitlin gave me an easy-to-follow exercise plan with simply counting calories, and that’s when I actually started to lose all the weight I gained when I went through the Menopause. Two years later and I have kept the weight off and at 61 I’m fitter and slimmer than I ever was in my forties and fifties.",
+        "name": "Gaynor",
+        "detail": "My mum and first client",
+        "anonymous": false
+      }
+    ]
+  }
+}
